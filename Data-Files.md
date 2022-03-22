@@ -17,7 +17,7 @@ This is the list of files you can currently upload to Octavian when creating a n
 ### Process
 1. You should probably start creating the tune in a music notation program such as [Sibelius](https://www.avid.com/sibelius). You can upload the original sib file as #7 in the list above. This file is optional and is uploaded only for sharing with other people and your own reference. If you choose a different program such [Finale](https://www.finalemusic.com/) or [MuseScore](https://musescore.com/) then you should export your score to MusicXML format and upload it as #9.
 
-2. When your score is ready you can export it to PDF and upload it as #6. This is the file that users will be able to download and print out for practicing offline.
+2. When your score is ready you can export it to PDF and upload it as #6. This is the file that users will be able to download.
 
 3. You should now create a panorama version of your score. It shouldn't contain [repetitions](https://en.wikipedia.org/wiki/Repetition_(music)) because that's how the Octavian player works: simple and straightforward. I recommend creating a new file in your program and using copy and paste of the parts of the original score. Upload original panorama files as #8 and #10.
 
