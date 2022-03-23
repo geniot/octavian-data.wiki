@@ -1,4 +1,4 @@
-This is the list of files you can currently upload to Octavian when creating a new tune:
+This is the list of files you can currently upload to Octavian when creating a new tune. Note that only 4 files are required, other files are optional.
 
 | # | File Type  | File Name Ends With | Required | Example | Comment |
 | - | -| -| -| - | - |
