@@ -21,7 +21,7 @@ This is the list of files you can currently upload to Octavian when creating a n
 
 3. You should now create a panorama version of your score. It shouldn't contain [repetitions](https://en.wikipedia.org/wiki/Repetition_(music)) because that's how the Octavian player works: simple and straightforward. I recommend creating a new file in your program and using copy and paste to move parts of the original score. Upload original panorama files as #8 and #10.
 
-4. At this point you should be able to export your panorama score to SVG and PNG formats. I recommend exporting the score first to SVG and then using [Inkscape](https://inkscape.org/) to modify it and further export it to PNG. The problem with Sibelius SVG export is that it adds unnecessary artifacts and the resulting SVG canvas is huge. 
+4. At this point you should be able to export your panorama score to SVG and PNG formats. I recommend exporting the score first to SVG and then using [Inkscape](https://inkscape.org/) you can modify it and further export it to PNG. The problem with Sibelius SVG export is that it adds unnecessary artifacts and the resulting SVG canvas is huge. Here is a separate page describing the process in detail: [Export panorama score to SVG and PNG](https://github.com/geniot/octavian-data/wiki/Export-panorama-score-to-SVG-and-PNG)
 
 5. #1 and #2 should be identical in size and notation. Use Inkscape to export your SVG file to PNG. PNG file is necessary because of the performance issues. Ideal height of the PNG file is 300 px.
 
