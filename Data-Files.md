@@ -4,7 +4,7 @@ You can upload multiple files. [MuseScore](https://musescore.org/en) is the nati
 | - | -| -| -| - | - |
 | 1 | MSCZ  | .mscz  | yes | [a_thin_rowan_tree.mscz](https://github.com/geniot/octavian-data/blob/master/accordion/a_thin_rowan_tree/a_thin_rowan_tree.mscz)| MSCZ is the compressed XML format used in MuseScore. |
 | 2 | PNG | .png  | no| [a_thin_rowan_tree_cover.png](https://github.com/geniot/octavian-data/blob/master/accordion/a_thin_rowan_tree/a_thin_rowan_tree_cover.png)| 250x250 image displayed in the catalogue. |
-| <code>3-17</code> | TXT | <layout_name>.txt  | no| [b_griff_bajan.txt](https://github.com/geniot/octavian-data/blob/master/accordion/a_thin_rowan_tree/b_griff_bajan.txt)| Fingering for a layout. |
+| 3&#x2011;17 | TXT | <layout_name>.txt  | no| [b_griff_bajan.txt](https://github.com/geniot/octavian-data/blob/master/accordion/a_thin_rowan_tree/b_griff_bajan.txt)| Fingering for a layout. |
 
 Right-hand fingering layouts currently supported by Octavian:
 
