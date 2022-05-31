@@ -1,8 +1,8 @@
-You can upload multiple files. [MuseScore](https://musescore.org/en) is the format used by Octavian. Please upload only **mscz** files (one per tune). 
+You can upload multiple files. [MuseScore](https://musescore.org/en) is the format used by default in Octavian. Please upload only **mscz** files (one per tune). 
 
 | # | File Type  | File Name Ends With | Required | Example | Comment |
 | - | -| -| -| - | - |
-| 1 | MSCZ  | .mscz  | yes | [a_thin_rowan_tree.mscz](https://github.com/geniot/octavian-data/blob/master/accordion/a_thin_rowan_tree/a_thin_rowan_tree.mscz)| MSCZ is the compressed native format used in MuseScore by default. |
+| 1 | MSCZ  | .mscz  | yes | [a_thin_rowan_tree.mscz](https://github.com/geniot/octavian-data/blob/master/accordion/a_thin_rowan_tree/a_thin_rowan_tree.mscz)| MSCZ is the compressed native format used in MuseScore. |
 | 2 | PNG | .png  | no| [a_thin_rowan_tree_cover.png](https://github.com/geniot/octavian-data/blob/master/accordion/a_thin_rowan_tree/a_thin_rowan_tree_cover.png)| 250x250 image displayed in the catalogue. |
 | 3 | TXT | <layout_name>.txt  | no| [b_griff_bajan.txt](https://github.com/geniot/octavian-data/blob/master/accordion/a_thin_rowan_tree/b_griff_bajan.txt)| Fingering for a layout. |
 
