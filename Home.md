@@ -1,1 +1,1 @@
-Welcome to the octavian-data wiki!
+Welcome to the Octavian Wiki! Check the menu on the right to see if you find something useful.
