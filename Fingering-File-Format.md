@@ -13,3 +13,16 @@
 - In measure 48 bass is played with the chord at the same time. That's why there is no space in this line.
 
 ![](https://raw.githubusercontent.com/geniot/octavian-data/master/assets/fingering_left.png)
+
+- You can enable key numbers on keys in settings
+
+![](https://raw.githubusercontent.com/geniot/octavian-data/master/assets/numbers.png)
+
+- These are the key numbers for the left hand:
+
+![](https://raw.githubusercontent.com/geniot/octavian-data/master/assets/numbers_left.png)
+
+- These are the key numbers for the right hand:
+
+![](https://raw.githubusercontent.com/geniot/octavian-data/master/assets/numbers_right.png)
+
