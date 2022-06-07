@@ -9,7 +9,7 @@
 
 ![](https://raw.githubusercontent.com/geniot/octavian-data/master/assets/fingering.png)
 
-- Left-hand in accordion has multiple keys for same basses and chords. See how you can specify keys in square brackets that should be played. 
+- Left-hand in accordion has multiple keys for same basses and chords. See how you can specify keys in square brackets that should be pressed. 
 - In measure 48 bass is played with the chord at the same time. That's why there is no space in this line.
 
 ![](https://raw.githubusercontent.com/geniot/octavian-data/master/assets/fingering_left.png)
