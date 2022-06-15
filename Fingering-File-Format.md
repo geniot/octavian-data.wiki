@@ -7,22 +7,22 @@
 - Numbers in square brackets mean accordion keys that should be pressed. There are alternative keys for each note and you can specify which key to press.
 - If a key number (in square brackets) is not specified all variants are highlighted for the left hand and the default variant from the main three rows is highlighted for the right hand.
 
-![](https://raw.githubusercontent.com/geniot/octavian-data/master/assets/fingering.png)
+![](https://raw.githubusercontent.com/geniot/octavian-docs/main/screenshots/fingering.png)
 
 - Left-hand in accordion has multiple keys for same basses and chords. See how you can specify keys in square brackets that should be pressed. 
 - In measure 48 bass is played with the chord at the same time. That's why there is no space in this line.
 
-![](https://raw.githubusercontent.com/geniot/octavian-data/master/assets/fingering_left.png)
+![](https://raw.githubusercontent.com/geniot/octavian-docs/main/screenshots/fingering_left.png)
 
 - You can enable key numbers on keys in settings
 
-![](https://raw.githubusercontent.com/geniot/octavian-data/master/assets/numbers.png)
+![](https://raw.githubusercontent.com/geniot/octavian-docs/main/screenshots/numbers.png)
 
 - These are the key numbers for the left hand:
 
-![](https://raw.githubusercontent.com/geniot/octavian-data/master/assets/numbers_left.png)
+![](https://raw.githubusercontent.com/geniot/octavian-docs/main/screenshots/numbers_left.png)
 
 - These are the key numbers for the right hand:
 
-![](https://raw.githubusercontent.com/geniot/octavian-data/master/assets/numbers_right.png)
+![](https://raw.githubusercontent.com/geniot/octavian-docs/main/screenshots/numbers_right.png)
 
